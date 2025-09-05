@@ -8,5 +8,10 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('ifelseApp');
+  color: string = 'blue';
+  chanegeDisplayName(value: string) {
+    this.color = value;
+   
+  }
+
 }
